@@ -1,0 +1,1 @@
+room_goto(rm_dubious_depths1);

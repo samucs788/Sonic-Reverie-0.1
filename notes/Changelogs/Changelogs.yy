@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"v1",
+  "%Name":"Changelogs",
+  "name":"Changelogs",
+  "parent":{
+    "name":"SonicRe",
+    "path":"SonicRe.yyp",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}
